@@ -1,0 +1,49 @@
+{
+  "title": "Our Best Works",
+  "viewAllCta": {
+    "label": "View All",
+    "href": "/projject"
+  },
+  "works": [
+    {
+      "id": "1-work",
+      "title": "Finns AI Finance",
+      "countLabel": "finnsai.vercel.app",
+      "accentColor": "#5ad19a",
+      "image": "/static/images/1-work.png",
+      "imageAlt": "Finns AI web application preview — Take Control for your Finances",
+      "href": "https://finnsai.vercel.app/",
+      "objectPosition": "center"
+    },
+    {
+      "id": "2-work",
+      "title": "Coding Ape Studio",
+      "countLabel": "coding-ape.vercel.app",
+      "accentColor": "#5bb8ff",
+      "image": "/static/images/2-work.png",
+      "imageAlt": "Coding Ape AI developer platform preview",
+      "href": "https://coding-ape.vercel.app/app",
+      "objectPosition": "top"
+    },
+    {
+      "id": "3-work",
+      "title": "Qiespend Fintech",
+      "countLabel": "fintech-dashboard-drab-xi.vercel.app",
+      "accentColor": "#b8f229",
+      "image": "/static/images/3-work.png",
+      "imageAlt": "Qiespend fintech analytics dashboard preview",
+      "href": "https://fintech-dashboard-drab-xi.vercel.app/",
+      "objectPosition": "20% 25%"
+    },
+    {
+      "id": "4-work",
+      "title": "UNO.io Leaderboard",
+      "countLabel": "krit-leaderboard.vercel.app",
+      "accentColor": "#7d88ff",
+      "image": "/static/images/4-work.png",
+      "imageAlt": "UNO.io Master Leaderboard web application preview",
+      "href": "https://krit-leaderboard.vercel.app/",
+      "objectPosition": "center"
+    }
+  ]
+}

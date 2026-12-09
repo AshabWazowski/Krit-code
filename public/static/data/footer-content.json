@@ -1,0 +1,154 @@
+{
+  "contactSection": {
+    "eyebrow": "Have something in Mind?",
+    "headline": "Get Connected",
+    "ctaLabel": "Contact us",
+    "email": "hello@bizdash.design",
+    "modalTitle": "Start a conversation",
+    "modalSubtitle": "Share your idea, timeline, or project brief and our interactive design team will reply within 24 hours."
+  },
+  "socials": [
+    {
+      "id": "twitter",
+      "label": "Twitter",
+      "href": "https://x.com/"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "href": "https://www.instagram.com/"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/"
+    },
+    {
+      "id": "behance",
+      "label": "Behance",
+      "href": "https://www.behance.net/"
+    },
+    {
+      "id": "dribbble",
+      "label": "Dribbble",
+      "href": "https://dribbble.com/"
+    }
+  ],
+  "legalLinks": [
+    {
+      "id": "privacy",
+      "label": "Privacy Policy",
+      "href": "/privacy",
+      "external": false
+    },
+    {
+      "id": "terms",
+      "label": "Terms & Conditions",
+      "href": "/terms",
+      "external": false
+    },
+    {
+      "id": "cookies",
+      "label": "Cookies Policy",
+      "href": "/cookies",
+      "external": false
+    },
+    {
+      "id": "map",
+      "label": "Map",
+      "href": "https://www.google.com/maps",
+      "external": true
+    }
+  ],
+  "footer": {
+    "tagline": "Interactive 3D, holographic systems, and high-craft digital products built by a global collective.",
+    "columns": [
+      {
+        "heading": "Navigation",
+        "links": [
+          { "label": "Home", "href": "/#home", "external": false },
+          { "label": "About us", "href": "/about", "external": false },
+          { "label": "Products", "href": "/#products", "external": false },
+          { "label": "Portfolio", "href": "/projject", "external": false },
+          { "label": "All Projects", "href": "/projject", "external": false },
+          { "label": "Team", "href": "/team", "external": false },
+          { "label": "Get Connected", "href": "/#contact", "external": false }
+        ]
+      },
+      {
+        "heading": "Live Projects",
+        "links": [
+          { "label": "Finns AI Finance", "href": "https://finnsai.vercel.app/", "external": true },
+          { "label": "Coding Ape Studio", "href": "https://coding-ape.vercel.app/app", "external": true },
+          { "label": "Qiespend Fintech", "href": "https://fintech-dashboard-drab-xi.vercel.app/", "external": true },
+          { "label": "UNO.io Leaderboard", "href": "https://krit-leaderboard.vercel.app/", "external": true }
+        ]
+      },
+      {
+        "heading": "Legal & BizDash",
+        "links": [
+          { "label": "Privacy Policy", "href": "/privacy", "external": false },
+          { "label": "Terms & Conditions", "href": "/terms", "external": false },
+          { "label": "Cookies Policy", "href": "/cookies", "external": false },
+          { "label": "BizDash Map", "href": "https://www.google.com/maps", "external": true }
+        ]
+      }
+    ],
+    "copyright": "© 2026 BizDash. All rights reserved."
+  },
+  "legalPages": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "updated": "Updated December 2026",
+      "summary": "How BizDash handles inquiries, analytics, and project communications.",
+      "sections": [
+        {
+          "heading": "Information We Collect",
+          "body": "When you reach out through our contact form or email, we collect only the name, email address, and project details you choose to share so we can respond to your inquiry."
+        },
+        {
+          "heading": "How We Use Information",
+          "body": "Your details are used solely for creative collaboration, project scoping, and client support. We never sell or lease personal data to third parties."
+        },
+        {
+          "heading": "Contact & Requests",
+          "body": "You may request access, correction, or deletion of your inquiry data at any time by writing to hello@bizdash.design."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "updated": "Updated December 2026",
+      "summary": "Guidelines governing use of the BizDash portfolio and client engagements.",
+      "sections": [
+        {
+          "heading": "Intellectual Property",
+          "body": "All 3D renders, typography systems, interactive prototypes, and showcase visuals presented on BizDash remain the intellectual property of BizDash or respective project partners."
+        },
+        {
+          "heading": "External Project Links",
+          "body": "Portfolio cards link to live deployed applications hosted externally. BizDash is not responsible for availability or third-party changes on external domains."
+        },
+        {
+          "heading": "Project Engagements",
+          "body": "All design, 3D production, and engineering deliverables are governed by signed project statements of work."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookies Policy",
+      "updated": "Updated December 2026",
+      "summary": "Minimal session preferences and performance storage used across BizDash.",
+      "sections": [
+        {
+          "heading": "Essential Storage",
+          "body": "BizDash uses strictly necessary browser storage only to keep interactive navigation and preference states responsive."
+        },
+        {
+          "heading": "Managing Preferences",
+          "body": "You can clear or restrict cookies and local storage at any time directly within your browser settings."
+        }
+      ]
+    }
+  }
+}

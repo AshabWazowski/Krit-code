@@ -1,0 +1,66 @@
+{
+  "eyebrow": "04 / SELECTED ARCHIVE",
+  "headlineTop": "All live",
+  "headlineBottom": "projects.",
+  "subtitle": "Interactive web applications, AI platforms, fintech dashboards, and multiplayer experiences crafted and shipped live.",
+  "backLabel": "Back to Home",
+  "categories": ["All", "AI & DeFi", "Developer Tools", "Fintech", "Gaming"],
+  "projects": [
+    {
+      "id": "1-work",
+      "index": "01",
+      "title": "Finns AI Finance",
+      "category": "AI & DeFi",
+      "domain": "finnsai.vercel.app",
+      "accentColor": "#5ad19a",
+      "summary": "AI-powered decentralized finance platform designed to simplify portfolio insights, asset protection, and intelligent financial workflows.",
+      "tags": ["AI Finance", "DeFi Platform", "Interactive UI"],
+      "image": "/static/images/1-work.png",
+      "imageAlt": "Finns AI web application preview — Take Control for your Finances",
+      "href": "https://finnsai.vercel.app/",
+      "objectPosition": "center"
+    },
+    {
+      "id": "2-work",
+      "index": "02",
+      "title": "Coding Ape Studio",
+      "category": "Developer Tools",
+      "domain": "coding-ape.vercel.app",
+      "accentColor": "#5bb8ff",
+      "summary": "All-in-one AI coding workspace combining an interactive code editor, AI doubt assistant, study planner, roadmap builder, and interview prep.",
+      "tags": ["AI Assistant", "Code Editor", "Learning Suite"],
+      "image": "/static/images/2-work.png",
+      "imageAlt": "Coding Ape AI developer platform preview",
+      "href": "https://coding-ape.vercel.app/app",
+      "objectPosition": "top"
+    },
+    {
+      "id": "3-work",
+      "index": "03",
+      "title": "Qiespend Fintech",
+      "category": "Fintech",
+      "domain": "fintech-dashboard-drab-xi.vercel.app",
+      "accentColor": "#b8f229",
+      "summary": "Dark-mode financial analytics dashboard featuring AI-generated spending limits, real-time cashflow charts, and virtual card management.",
+      "tags": ["Analytics", "Spending AI", "Dashboard UI"],
+      "image": "/static/images/3-work.png",
+      "imageAlt": "Qiespend fintech analytics dashboard preview",
+      "href": "https://fintech-dashboard-drab-xi.vercel.app/",
+      "objectPosition": "20% 25%"
+    },
+    {
+      "id": "4-work",
+      "index": "04",
+      "title": "UNO.io Leaderboard",
+      "category": "Gaming",
+      "domain": "krit-leaderboard.vercel.app",
+      "accentColor": "#7d88ff",
+      "summary": "Competitive multiplayer ranking experience where players create friend groups, track match wins, and climb the global UNO master leaderboard.",
+      "tags": ["Multiplayer", "Global Ranks", "Gaming UX"],
+      "image": "/static/images/4-work.png",
+      "imageAlt": "UNO.io Master Leaderboard web application preview",
+      "href": "https://krit-leaderboard.vercel.app/",
+      "objectPosition": "center"
+    }
+  ]
+}

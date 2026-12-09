@@ -1,0 +1,48 @@
+{
+  "eyebrow": "02 / ABOUT OUR AGENCY",
+  "headlineTop": "Web & Mobile",
+  "headlineBottom": "engineering.",
+  "subtitle": "We are a full-stack digital agency specializing in custom web development and mobile app building—turning ambitious ideas into fast, reliable products.",
+  "backLabel": "Back to Home",
+  "story": {
+    "title": "Built for speed, craft, and scale.",
+    "body": "From SaaS dashboards and AI-powered web platforms to cross-platform iOS and Android applications, our engineering and design teams work end-to-end with founders and enterprises to ship software users love.",
+    "image": "/static/images/section2.png",
+    "imageAlt": "BizDash agency creative direction artwork",
+    "badge": "BizDash Web & Mobile"
+  },
+  "metrics": [
+    { "value": "520+", "label": "Shipped Releases" },
+    { "value": "10+", "label": "Years Building" },
+    { "value": "50+", "label": "Team & Experts" }
+  ],
+  "services": [
+    {
+      "index": "01",
+      "title": "Custom Web Development",
+      "description": "High-performance Next.js, React, and TypeScript web applications engineered for SEO, accessibility, and real-time interactivity.",
+      "accentColor": "#a8ec26",
+      "stack": ["Next.js", "React", "TypeScript", "Node.js"]
+    },
+    {
+      "index": "02",
+      "title": "Mobile App Building",
+      "description": "Native-feel iOS and Android applications built with React Native and Flutter, featuring smooth 60fps animations and offline sync.",
+      "accentColor": "#6dd4bf",
+      "stack": ["React Native", "Flutter", "iOS & Android", "Push & Sync"]
+    },
+    {
+      "index": "03",
+      "title": "UI/UX & Product Architecture",
+      "description": "Design systems, interactive prototypes, cloud APIs, and scalable databases structured to grow cleanly from MVP to enterprise.",
+      "accentColor": "#5bb8ff",
+      "stack": ["Design Systems", "Cloud APIs", "PostgreSQL", "DevOps"]
+    }
+  ],
+  "ctaBanner": {
+    "eyebrow": "Explore What We Build",
+    "headline": "Meet the engineers & shipped work behind BizDash.",
+    "primaryCta": { "label": "View All Projects", "href": "/projject" },
+    "secondaryCta": { "label": "Meet our Team", "href": "/team" }
+  }
+}
