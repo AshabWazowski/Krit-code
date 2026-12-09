@@ -1,0 +1,50 @@
+{
+  "eyebrow": "05 / BIZDASH COLLECTIVE",
+  "headlineTop": "Meet the",
+  "headlineBottom": "team.",
+  "subtitle": "The core leadership and engineering minds driving BizDash's interactive products, client delivery, and technical craft.",
+  "backLabel": "Back to Home",
+  "stats": [
+    { "value": "50+", "label": "Global Collaborators" },
+    { "value": "520", "label": "Complete Projects" },
+    { "value": "10+", "label": "Years Experience" }
+  ],
+  "members": [
+    {
+      "id": "haider",
+      "index": "01",
+      "name": "Haider Abidi",
+      "role": "Technical and Development Head",
+      "image": "/static/images/Haider.jpg",
+      "imageAlt": "Portrait of Haider Abidi, Technical and Development Head",
+      "objectPosition": "50% 24%",
+      "accentColor": "#a8ec26",
+      "bio": "Leads technical architecture, full-stack engineering, and interactive web systems across BizDash's flagship builds.",
+      "focus": ["Architecture", "Full-Stack", "Technical Lead"]
+    },
+    {
+      "id": "abbas",
+      "index": "02",
+      "name": "Abbas Rizvi",
+      "role": "Senior Developer",
+      "image": "/static/images/Abbas.jpeg",
+      "imageAlt": "Portrait of Abbas Rizvi, Senior Developer",
+      "objectPosition": "50% 20%",
+      "accentColor": "#6dd4bf",
+      "bio": "Crafts high-performance web applications, scalable backend integrations, and responsive motion-driven interfaces.",
+      "focus": ["Frontend Craft", "APIs & Systems", "Performance"]
+    },
+    {
+      "id": "suhail",
+      "index": "03",
+      "name": "Suhail Abbas Naqvi",
+      "role": "Senior Sales and Management",
+      "image": "/static/images/Suhail.png",
+      "imageAlt": "Portrait of Suhail Abbas Naqvi, Senior Sales and Management",
+      "objectPosition": "50% 18%",
+      "accentColor": "#5bb8ff",
+      "bio": "Spearheads client partnerships, project management, and business strategy from initial concept to launch.",
+      "focus": ["Sales Strategy", "Operations", "Client Success"]
+    }
+  ]
+}

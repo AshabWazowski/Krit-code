@@ -1,0 +1,36 @@
+{
+  "featuredCard": {
+    "titleLines": ["Holo graphic", "design"],
+    "description": "Holography is a technique that enables a wavefront to be recorded and later reconstructed.",
+    "image": "/static/images/section2.png",
+    "imageAlt": "3D studio mascot character showcase artwork",
+    "href": "#project-03"
+  },
+  "studioInfo": {
+    "title": "BizDash",
+    "description": "We are a full-stack digital agency specializing in custom web development and mobile app building—partnering with founders and teams to ship fast, scalable products."
+  },
+  "taglineLines": ["for interactive", "design!"],
+  "teamBanner": {
+    "avatars": [
+      {
+        "src": "/static/images/Haider.jpg",
+        "alt": "Haider Abidi, Technical and Development Head",
+        "objectPosition": "50% 24%"
+      },
+      {
+        "src": "/static/images/Abbas.jpeg",
+        "alt": "Abbas Rizvi, Senior Developer",
+        "objectPosition": "50% 20%"
+      },
+      {
+        "src": "/static/images/Suhail.png",
+        "alt": "Suhail Abbas Naqvi, Senior Sales and Management",
+        "objectPosition": "50% 18%"
+      }
+    ],
+    "countBadge": "50+",
+    "labelLines": ["Meet our Team"],
+    "href": "/team"
+  }
+}

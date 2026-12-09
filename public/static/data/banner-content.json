@@ -1,0 +1,90 @@
+{
+  "brand": {
+    "prefix": "Biz",
+    "accent": "Dash",
+    "fullName": "BizDash"
+  },
+  "navigation": {
+    "links": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "#home"
+      },
+      {
+        "id": "products",
+        "label": "Products",
+        "href": "#products"
+      },
+      {
+        "id": "about",
+        "label": "About us",
+        "href": "/about"
+      },
+      {
+        "id": "portfolio",
+        "label": "Portfolio",
+        "href": "/projject"
+      },
+      {
+        "id": "team",
+        "label": "Team",
+        "href": "/team"
+      }
+    ],
+    "actions": {
+      "secondary": {
+        "id": "account",
+        "label": "Account",
+        "href": "#account"
+      },
+      "primary": {
+        "id": "contact",
+        "label": "Contact Us",
+        "href": "#contact"
+      }
+    }
+  },
+  "hero": {
+    "headlineTop": "First an",
+    "headlineBottom": "idea.",
+    "backgroundImage": "/static/images/banner.png",
+    "backgroundAlt": "3D stylized studio mascot character sitting on a vibrant olive-chartreuse backdrop",
+    "scrollLabel": "SCROLL",
+    "description": "We are a digital agency specializing in web development and mobile app building, crafting scalable software for modern brands.",
+    "stats": [
+      {
+        "id": "projects",
+        "value": "520",
+        "label": "Complete Project"
+      },
+      {
+        "id": "experience",
+        "value": "10+",
+        "label": "Years experience"
+      }
+    ],
+    "showcaseCards": [
+      {
+        "index": "01",
+        "titleLines": ["Interactive", "3D worlds"],
+        "href": "#project-01"
+      },
+      {
+        "index": "02",
+        "titleLines": ["Motion &", "brand systems"],
+        "href": "#project-02"
+      },
+      {
+        "index": "03",
+        "titleLines": ["Holo graphic", "design"],
+        "href": "#project-03"
+      }
+    ],
+    "defaultCardIndex": 2,
+    "cta": {
+      "label": "View All Projects",
+      "href": "/projject"
+    }
+  }
+}
